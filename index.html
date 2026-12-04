@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barberia Xamfrà · Barbería en Gràcia, Barcelona</title>
+  <meta name="description" content="Barberia Xamfrà: barbería de barrio en Gràcia, Barcelona. Degradados, afeitado clásico con navaja y toalla caliente. Reserva online.">
+  <meta name="theme-color" content="#2F4A3A">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#principal">Saltar al contenido</a>
+
+  <header class="site-header" id="cabecera">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio" aria-label="Xamfrà, inicio">
+        <img src="img/logo.svg" alt="" width="40" height="40">
+        <span class="brand-name">Xamfrà <small>Barberia · Gràcia</small></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#salon">El salón</a>
+        <a href="#visitanos">Horario</a>
+        <a class="btn btn-small" href="#reserva">Pedir cita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal">
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Navaja, tijera y <em>conversación</em>.</h1>
+          <p class="lead">Barbería de las de antes en una esquina de Gràcia. Toalla caliente, sillones de los sesenta y degradados de hoy. Entras con prisa y sales con otra cara.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#reserva">Reservar cita</a>
+            <a class="link-arrow" href="#servicios">Ver precios</a>
+          </div>
+          <p class="status" id="estado" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="status-text">Martes a sábado</span>
+          </p>
+        </div>
+        <figure class="hero-art">
+          <img src="img/hero.svg" alt="Ilustración: poste de barbero, tijeras, peine, brocha de afeitar y navaja sobre suelo hidráulico" width="600" height="720">
+        </figure>
+      </div>
+    </section>
+
+    <!-- TIRA -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track"><span>Degradados</span><span>Afeitado a navaja</span><span>Toalla caliente</span><span>Barba</span><span>Tijera clásica</span><span>Café o vermut</span><span>Degradados</span><span>Afeitado a navaja</span><span>Toalla caliente</span><span>Barba</span><span>Tijera clásica</span><span>Café o vermut</span></div>
+    </div>
+
+    <!-- SERVICIOS -->
+    <section class="section services" id="servicios">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>La carta</h2>
+          <p>Precios cerrados, con IVA. Sin sorpresas al pagar: lo que ves es lo que cuesta.</p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Tipo de servicio">
+          <button role="tab" aria-selected="true" aria-controls="tab-corte" id="t-corte">Corte</button>
+          <button role="tab" aria-selected="false" aria-controls="tab-barba" id="t-barba" tabindex="-1">Barba</button>
+          <button role="tab" aria-selected="false" aria-controls="tab-ritual" id="t-ritual" tabindex="-1">Rituales</button>
+        </div>
+
+        <div class="menu-panel" role="tabpanel" id="tab-corte" aria-labelledby="t-corte">
+          <ul class="price-list">
+            <li><span class="pl-name">Corte clásico <small>tijera y acabado a navaja</small></span><span class="pl-dots"></span><span class="pl-time">30 min</span><span class="pl-price">20 €</span></li>
+            <li><span class="pl-name">Degradado <small>skin fade, low o mid, a tu medida</small></span><span class="pl-dots"></span><span class="pl-time">40 min</span><span class="pl-price">22 €</span></li>
+            <li><span class="pl-name">Corte y barba <small>el combo más pedido</small></span><span class="pl-dots"></span><span class="pl-time">60 min</span><span class="pl-price">32 €</span></li>
+            <li><span class="pl-name">Rapado <small>a máquina, un solo número</small></span><span class="pl-dots"></span><span class="pl-time">15 min</span><span class="pl-price">12 €</span></li>
+            <li><span class="pl-name">Corte infantil <small>hasta 12 años, con paciencia</small></span><span class="pl-dots"></span><span class="pl-time">25 min</span><span class="pl-price">15 €</span></li>
+          </ul>
+        </div>
+        <div class="menu-panel" role="tabpanel" id="tab-barba" aria-labelledby="t-barba" hidden>
+          <ul class="price-list">
+            <li><span class="pl-name">Afeitado clásico <small>navaja, toalla caliente y bálsamo</small></span><span class="pl-dots"></span><span class="pl-time">35 min</span><span class="pl-price">22 €</span></li>
+            <li><span class="pl-name">Arreglo de barba <small>forma, volumen y perfilado</small></span><span class="pl-dots"></span><span class="pl-time">25 min</span><span class="pl-price">14 €</span></li>
+            <li><span class="pl-name">Perfilado de bigote <small>para mantener entre visitas</small></span><span class="pl-dots"></span><span class="pl-time">10 min</span><span class="pl-price">8 €</span></li>
+            <li><span class="pl-name">Color de barba <small>disimula canas, natural</small></span><span class="pl-dots"></span><span class="pl-time">30 min</span><span class="pl-price">18 €</span></li>
+          </ul>
+        </div>
+        <div class="menu-panel" role="tabpanel" id="tab-ritual" aria-labelledby="t-ritual" hidden>
+          <ul class="price-list">
+            <li><span class="pl-name">El Xamfrà <small>corte, afeitado, mascarilla y bebida</small></span><span class="pl-dots"></span><span class="pl-time">90 min</span><span class="pl-price">48 €</span></li>
+            <li><span class="pl-name">Lavado y masaje <small>champú, masaje craneal y secado</small></span><span class="pl-dots"></span><span class="pl-time">15 min</span><span class="pl-price">10 €</span></li>
+            <li><span class="pl-name">Cejas a navaja <small>limpieza discreta</small></span><span class="pl-dots"></span><span class="pl-time">10 min</span><span class="pl-price">6 €</span></li>
+            <li><span class="pl-name">Cubrir canas <small>color en el cabello, tono natural</small></span><span class="pl-dots"></span><span class="pl-time">40 min</span><span class="pl-price">20 €</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EQUIPO -->
+    <section class="section team" id="equipo">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Los de la casa</h2>
+          <p>Tres sillones, tres oficios. Pide por tu barbero y se acordará de cómo lo llevabas la última vez.</p>
+        </div>
+        <ul class="team-list">
+          <li class="member">
+            <div class="member-photo"><img src="img/equipo-laia.svg" alt="Retrato ilustrado de Laia" width="400" height="500" loading="lazy"></div>
+            <h3>Laia Ferrer</h3>
+            <p class="member-role">Degradados · diseños</p>
+            <p>Pulso de cirujana con la máquina. Sus fades no tienen escalones, y si quieres una raya dibujada, te la hace a mano alzada.</p>
+          </li>
+          <li class="member">
+            <div class="member-photo"><img src="img/equipo-marc.svg" alt="Retrato ilustrado de Marc" width="400" height="500" loading="lazy"></div>
+            <h3>Marc Soler</h3>
+            <p class="member-role">Fundador · navaja</p>
+            <p>Abrió Xamfrà después de quince años en barberías del Raval. El afeitado clásico es suyo: tres toallas calientes y ni un corte.</p>
+          </li>
+          <li class="member">
+            <div class="member-photo"><img src="img/equipo-nuria.svg" alt="Retrato ilustrado de Núria" width="400" height="500" loading="lazy"></div>
+            <h3>Núria Camps</h3>
+            <p class="member-role">Tijera · rizos</p>
+            <p>Si tienes rizo o mucho volumen, es tu persona. Corta en seco, mechón a mechón, para que el pelo caiga como tiene que caer.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SALON -->
+    <section class="section salon" id="salon">
+      <div class="wrap salon-grid">
+        <figure class="salon-art">
+          <img src="img/salon.svg" alt="Ilustración de la barbería: espejo en arco, sillón verde, ventana y suelo de baldosa hidráulica" width="800" height="560" loading="lazy">
+        </figure>
+        <div class="salon-copy">
+          <h2>Un bajo de 1910, con su suelo original</h2>
+          <p>Antes fue una mercería. Al levantar el linóleo apareció la baldosa hidráulica de siempre, y decidimos montar la barbería alrededor de ella.</p>
+          <ul class="facts">
+            <li><strong>3</strong> sillones de los años sesenta, restaurados</li>
+            <li><strong>3</strong> toallas calientes en cada afeitado</li>
+            <li><strong>0</strong> minutos de espera si vienes con cita</li>
+          </ul>
+          <blockquote class="quote">
+            <p>“Vine por un corte rápido y ahora es mi media hora favorita del mes. El afeitado de Marc no tiene nombre.”</p>
+            <footer>Jordi P., cliente desde 2019</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVA -->
+    <section class="section booking" id="reserva">
+      <div class="wrap booking-grid">
+        <div class="booking-intro">
+          <h2>Coge sitio en el sillón</h2>
+          <p>Elige servicio, barbero, día y hora. Te confirmamos por WhatsApp en menos de una hora, en horario de apertura.</p>
+          <p class="note">Web de demostración: el formulario no envía datos a ningún sitio.</p>
+        </div>
+
+        <form class="booking-form" id="form-reserva" novalidate>
+          <div class="field">
+            <label for="servicio">Servicio</label>
+            <select id="servicio" name="servicio" required>
+              <option value="">Elige un servicio</option>
+              <optgroup label="Corte">
+                <option>Corte clásico</option><option>Degradado</option><option>Corte y barba</option><option>Rapado</option><option>Corte infantil</option>
+              </optgroup>
+              <optgroup label="Barba">
+                <option>Afeitado clásico</option><option>Arreglo de barba</option><option>Perfilado de bigote</option><option>Color de barba</option>
+              </optgroup>
+              <optgroup label="Rituales">
+                <option>El Xamfrà</option><option>Lavado y masaje</option><option>Cejas a navaja</option><option>Cubrir canas</option>
+              </optgroup>
+            </select>
+            <p class="error" id="err-servicio"></p>
+          </div>
+
+          <fieldset class="field">
+            <legend>Barbero</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="estilista" value="Cualquiera" checked><span>Me da igual</span></label>
+              <label class="chip"><input type="radio" name="estilista" value="Laia"><span>Laia</span></label>
+              <label class="chip"><input type="radio" name="estilista" value="Marc"><span>Marc</span></label>
+              <label class="chip"><input type="radio" name="estilista" value="Núria"><span>Núria</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="fecha">Día</label>
+            <input type="date" id="fecha" name="fecha" required>
+            <p class="hint">Abrimos de martes a sábado.</p>
+            <p class="error" id="err-fecha"></p>
+          </div>
+
+          <fieldset class="field">
+            <legend>Hora</legend>
+            <div class="slots" id="horas"><p class="slots-empty">Elige un día para ver las horas libres.</p></div>
+            <p class="error" id="err-hora"></p>
+          </fieldset>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" autocomplete="given-name" required>
+              <p class="error" id="err-nombre"></p>
+            </div>
+            <div class="field">
+              <label for="telefono">Móvil</label>
+              <input type="tel" id="telefono" name="telefono" autocomplete="tel" inputmode="tel" placeholder="600 000 000" required>
+              <p class="error" id="err-telefono"></p>
+            </div>
+          </div>
+
+          <button class="btn btn-block" type="submit">Confirmar cita</button>
+        </form>
+
+        <div class="booking-done" id="reserva-ok" hidden tabindex="-1">
+          <img src="img/logo.svg" alt="" width="56" height="56">
+          <h3>Sillón reservado</h3>
+          <p id="reserva-resumen"></p>
+          <button class="link-arrow" type="button" id="otra-cita">Pedir otra cita</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISITANOS -->
+    <section class="section visit" id="visitanos">
+      <div class="wrap visit-grid">
+        <div>
+          <h2>Pásate por la esquina</h2>
+          <address>
+            Carrer de Verdi, 47 (esquina)<br>08012 Barcelona · Gràcia<br>
+            <a href="tel:+34600000000">600 000 000</a>
+          </address>
+          <p class="metro">Metro L3 Fontana, a 4 minutos andando.</p>
+          <table class="hours" id="horario">
+            <caption class="sr-only">Horario de apertura</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Lunes</th><td>Cerrado</td></tr>
+              <tr data-day="2"><th scope="row">Martes</th><td>10:00 – 20:00</td></tr>
+              <tr data-day="3"><th scope="row">Miércoles</th><td>10:00 – 20:00</td></tr>
+              <tr data-day="4"><th scope="row">Jueves</th><td>10:00 – 21:00</td></tr>
+              <tr data-day="5"><th scope="row">Viernes</th><td>10:00 – 21:00</td></tr>
+              <tr data-day="6"><th scope="row">Sábado</th><td>09:00 – 15:00</td></tr>
+              <tr data-day="0"><th scope="row">Domingo</th><td>Cerrado</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figure class="map">
+          <img src="img/mapa.svg" alt="Mapa esquemático de Gràcia con el salón marcado cerca del metro Fontana" width="800" height="560" loading="lazy">
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#inicio"><img src="img/logo.svg" alt="" width="32" height="32"><span class="brand-name">Xamfrà</span></a>
+      <p>Barberia de barri · Gràcia, Barcelona</p>
+      <p class="small">Negocio ficticio creado como plantilla de demostración. © <span id="anio">2026</span></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
